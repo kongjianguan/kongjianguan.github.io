@@ -1,6 +1,6 @@
 ---
 layout: red
-title: ICPC 51st 南昌追加场
+title: ICPC 51st 亚洲区域赛南昌追加场
 date: 2026-12-21 20:16:51
 photos:
   - /images/uploads/afbcf641c60c61d9205c48320533559a13af7a92ef0d74ccaa7a2d16388b4463.jpg
